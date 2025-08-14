@@ -1,0 +1,11 @@
+{
+  "item.mg.leather_brace" : "Leather Brace",
+  "item.mg.gauntlet" : "Casting Gauntlet",
+  "item.mg.gold_plating" : "Gold Plating",
+
+  "block.mg.gat" : "Gauntlet Assembly Table",
+
+  "gui.mg.button" : "Craft",
+
+  "itemGroup.mg.GAUNTLETTAB": "Gauntlet Materials"
+}

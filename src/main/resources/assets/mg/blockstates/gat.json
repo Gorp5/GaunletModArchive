@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north": { "model": "mg:block/gat", "y": 180 },
+    "facing=south": { "model": "mg:block/gat", "y": 0 },
+    "facing=west": { "model": "mg:block/gat", "y": 90 },
+    "facing=east": { "model": "mg:block/gat", "y": 270 },
+    "facing=up": { "model": "mg:block/gat", "x": -270 },
+    "facing=down": { "model": "mg:block/gat", "x": 270 }
+  }
+}
+
+
